@@ -12,9 +12,17 @@ iPad with a Pencil.
 It began as one person's portfolio and is released as-is under the MIT
 licence for anyone to use, fork and reshape.
 
-> **Project status:** feature-complete for a single-owner site, but not
-> actively developed by its original author. There is no automated test suite.
-> Issues and pull requests are welcome; see [CONTRIBUTING.md](CONTRIBUTING.md).
+> **Project status: early release, about 99% there.** The code ran its
+> author's own site, and this release installs, builds and passes lint and
+> type-check from a clean clone. What has not been done yet is a
+> start-to-finish setup on a brand-new Supabase project following only this
+> README, so steps 2 to 6 of the [Quick start](#quick-start) may still have a
+> rough edge. If you hit one, please
+> [open an issue](https://github.com/HussainAlmukhtar/creatofolio/issues).
+>
+> It is feature-complete for a single-owner site and is not actively
+> developed by its original author. There is no automated test suite. Issues
+> and pull requests are welcome; see [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ![The landing page: an arcade machine with the game running in its screen](docs/images/landing.jpg)
 
